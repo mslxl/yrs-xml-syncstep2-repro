@@ -16,6 +16,9 @@ pnpm install --ignore-workspace
 node run.mjs
 ```
 
+`node run.mjs` exits with a non-zero status when the bug is reproduced. The
+GitHub Actions workflow uses that behavior so CI fails while the bug is still present.
+
 You can also run the steps separately:
 
 ```bash

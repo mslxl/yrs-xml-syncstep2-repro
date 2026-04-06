@@ -1,9 +1,10 @@
 use std::fs;
 use std::path::PathBuf;
+use std::process::ExitCode;
 use yrs::updates::decoder::Decode;
 use yrs::{Doc, GetString, ReadTxn, Transact, Update};
 
-fn main() {
+fn main() -> ExitCode {
     let out_dir = PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("out");
     let before_path = out_dir.join("before-from-yjs.bin");
     let diff_path = out_dir.join("diff-from-yjs.bin");
@@ -44,7 +45,9 @@ fn main() {
 
     if result == expected {
         println!("Mismatch not reproduced.");
+        ExitCode::SUCCESS
     } else {
         println!("Mismatch reproduced: Yrs kept the old child under the same parent.");
+        ExitCode::FAILURE
     }
 }
