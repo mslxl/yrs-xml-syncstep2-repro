@@ -4,4 +4,4 @@ version = "0.1.0"
 edition = "2021"
 
 [dependencies]
-yrs = { version = "0.25.0", features = ["sync", "weak"] }
+yrs = { git = "https://github.com/mslxl/y-crdt", rev = "7d690a2bb9355e039510c901fee3527ed39fcf6f", package = "yrs", features = ["sync", "weak"] }

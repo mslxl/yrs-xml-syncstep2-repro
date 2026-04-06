@@ -391,8 +391,7 @@ checksum = "f0805222e57f7521d6a62e36fa9163bc891acd422f971defe97d64e70d0a4fe5"
 [[package]]
 name = "yrs"
 version = "0.25.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "f6893d39bc55d014e4a1d0e71d06c0c41590d5cdeac35c126be44998bc320cff"
+source = "git+https://github.com/mslxl/y-crdt?rev=7d690a2bb9355e039510c901fee3527ed39fcf6f#7d690a2bb9355e039510c901fee3527ed39fcf6f"
 dependencies = [
  "arc-swap",
  "async-lock",
