@@ -1,0 +1,13 @@
+{
+  "name": "yrs-bug",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@10.17.0",
+  "dependencies": {
+    "yjs": "^13.6.29"
+  },
+  "scripts": {
+    "export": "node export-from-yjs.mjs",
+    "repro": "node run.mjs"
+  }
+}

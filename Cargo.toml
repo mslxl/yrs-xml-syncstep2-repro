@@ -1,0 +1,7 @@
+[package]
+name = "yrs-bug"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+yrs = { version = "0.25.0", features = ["sync", "weak"] }
